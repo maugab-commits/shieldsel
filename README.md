@@ -2,7 +2,7 @@
 
 **Check how a message might land before you send it.**
 
-Shieldsel is a prompt for AI assistants, designed with neurodivergent people (autistic, ADHD and others) in mind. It reads a draft, says how the recipient might take it differently from what you mean, and suggests a rewrite in your own voice. You decide what to send.
+Shieldsel is a prompt for AI assistants, designed with neurodivergent people (autistic, ADHD and others) in mind. It reads a draft or a situation, says how the recipient might take it differently from what you mean, and suggests a rewrite or approach in your own voice. You decide what to send.
 
 ## What it looks for
 
@@ -15,7 +15,7 @@ Shieldsel is a prompt for AI assistants, designed with neurodivergent people (au
 
 It judges the whole message in context, not single words.
 
-## Example
+## Working with messages
 
 **You write:** "Why did you change the time?"
 
@@ -26,6 +26,22 @@ It judges the whole message in context, not single words.
 **Rewrite:** "No problem with the new time, just curious: why did it change?"
 
 (Use it only if the new time really is fine with you.)
+
+## Working with situations
+
+Sometimes you don't have a draft yet, or the problem is more about the context than the words. You can describe the situation instead:
+
+1. **The context**: What happened or what was said recently
+2. **Your real intention**: What you want to clarify, achieve or establish (your logical truth)
+3. **Your worry**: What you fear they might think or how you think they'll distort it
+
+Shieldsel will then give you:
+
+- **Your real intention**: A sentence summarizing your goal
+- **How they might interpret it**: Where the risk is that they'll read it as manipulation, harassment or emotional blackmail, and why that misreading happens
+- **How to approach it in your voice**: One or two ways to act or express yourself that keep your honesty and logic but "defuse" their alarms
+
+This is useful when you're worried about how something will land before you even write it, or when past messages have already been misunderstood.
 
 ## Safety comes first
 
@@ -45,7 +61,7 @@ Some messages hurt or pressure people even when understood correctly. Shieldsel 
 
 ## Installation
 
-Add `SKILL.md` as a skill, or paste its contents (without the header between the `---` lines) into your assistant's custom instructions. Then ask, for example: "How might this come across to my boss? [message]"
+Add `SKILL.md` as a skill, or paste its contents (without the header between the `---` lines) into your assistant's custom instructions. Then ask, for example: "How might this come across to my boss? [message]" or "I'm in this situation: [context, intention, worry]. How should I approach it?"
 
 ## Contributing
 
